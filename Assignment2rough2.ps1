@@ -21,11 +21,11 @@ if (Test-Path -Path $dir) {
        Write-Host "File: $filename | Size: $size KB | Category: Small"
         $filesmall = $filesmall + 1
         } elseif ($filesize -gt 1 -and $filesize -le 100) {
-        Write-Host "File: $filename | Size: $size | Category: Medium"
+        Write-Host "File: $filename | Size: $size KB | Category: Medium"
         $filemed = $filemed + 1
         } 
          elseif ($filesize -gt 1000) {
-         Write-Host "File: $filename | Size: $size | Category Large"
+         Write-Host "File: $filename | Size: $size KB | Category Large"
         $filelarge = $filelarge + 1
         } 
         }
@@ -41,4 +41,5 @@ else {
     Start-Sleep -Milliseconds 500
     exit
 }
+
 
