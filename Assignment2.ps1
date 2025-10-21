@@ -23,14 +23,14 @@ if (Test-Path -Path $dir) {
         $filename = $file.Name
         if ($filesize -le 1) {
        Write-Host "File: $filename | Size: $size KB | Category: Small"
-        $filesmall = $filesmall + 1
+        $filesmall++
         } elseif ($filesize -gt 1 -and $filesize -le 100) {
         Write-Host "File: $filename | Size: $size KB | Category: Medium"
-        $filemed = $filemed + 1
+        $filemed++
         } 
          elseif ($filesize -gt 1000) {
          Write-Host "File: $filename | Size: $size KB | Category Large"
-        $filelarge = $filelarge + 1
+        $filelarge++
         } 
         }
 Write-Host "
